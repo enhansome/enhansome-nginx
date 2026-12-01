@@ -19,7 +19,7 @@
             "open_issues": 325,
             "owner": "openresty",
             "repo": "openresty",
-            "stars": 14184,
+            "stars": 14185,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -40,7 +40,7 @@
             "open_issues": 497,
             "owner": "alibaba",
             "repo": "tengine",
-            "stars": 13436,
+            "stars": 13438,
             "topics": [
               "forward-proxy",
               "health-check",
@@ -110,11 +110,11 @@
             "id": 613829,
             "language": "C",
             "license": null,
-            "last_commit": "2026-11-29T15:19:44Z",
-            "open_issues": 394,
+            "last_commit": "2026-11-30T14:29:20Z",
+            "open_issues": 393,
             "owner": "openresty",
             "repo": "lua-nginx-module",
-            "stars": 11801,
+            "stars": 11802,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -159,8 +159,8 @@
             "id": 4246391,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:56:44Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-30T18:02:33Z",
+            "open_issues": 0,
             "owner": "matsumotory",
             "repo": "ngx_mruby",
             "stars": 997,
@@ -254,7 +254,7 @@
                 "open_issues": 325,
                 "owner": "openresty",
                 "repo": "openresty",
-                "stars": 14184,
+                "stars": 14185,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -272,10 +272,10 @@
                 "language": "C",
                 "license": "BSD-2-Clause",
                 "last_commit": "2024-12-24T10:28:38Z",
-                "open_issues": 1159,
+                "open_issues": 1158,
                 "owner": "arut",
                 "repo": "nginx-rtmp-module",
-                "stars": 14025,
+                "stars": 14023,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -292,11 +292,11 @@
                 "id": 613829,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-29T15:19:44Z",
-                "open_issues": 394,
+                "last_commit": "2026-11-30T14:29:20Z",
+                "open_issues": 393,
                 "owner": "openresty",
                 "repo": "lua-nginx-module",
-                "stars": 11801,
+                "stars": 11802,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -470,7 +470,7 @@
                 "open_issues": 178,
                 "owner": "yaoweibin",
                 "repo": "nginx_upstream_check_module",
-                "stars": 2160,
+                "stars": 2159,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -587,7 +587,7 @@
                 "open_issues": 32,
                 "owner": "openresty",
                 "repo": "echo-nginx-module",
-                "stars": 1194,
+                "stars": 1193,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -629,7 +629,7 @@
                 "open_issues": 48,
                 "owner": "FRiCKLE",
                 "repo": "ngx_cache_purge",
-                "stars": 1089,
+                "stars": 1088,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -716,8 +716,8 @@
                 "id": 4246391,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-29T13:56:44Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T18:02:33Z",
+                "open_issues": 0,
                 "owner": "matsumotory",
                 "repo": "ngx_mruby",
                 "stars": 997,
@@ -792,7 +792,7 @@
                 "open_issues": 38,
                 "owner": "yzprofile",
                 "repo": "ngx_http_dyups_module",
-                "stars": 872,
+                "stars": 871,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -813,7 +813,7 @@
                 "open_issues": 34,
                 "owner": "alibaba",
                 "repo": "nginx-http-concat",
-                "stars": 868,
+                "stars": 867,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -904,6 +904,27 @@
             },
             {
               "node_type": "item",
+              "title": "naxsi",
+              "description": "NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX",
+                "homepage": null,
+                "id": 466452096,
+                "language": "C",
+                "license": "GPL-3.0",
+                "last_commit": "2026-10-26T11:08:30Z",
+                "open_issues": 20,
+                "owner": "wargio",
+                "repo": "naxsi",
+                "stars": 534,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T21:22:28.977Z"
+            },
+            {
+              "node_type": "item",
               "title": "testcookie-nginx-module",
               "description": "simple robot mitigation module using cookie based challenge/response technique.",
               "children": [],
@@ -925,27 +946,6 @@
                   "nginx",
                   "nginx-module"
                 ]
-              },
-              "first_seen": "2026-08-28T21:22:28.977Z"
-            },
-            {
-              "node_type": "item",
-              "title": "naxsi",
-              "description": "NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX",
-                "homepage": null,
-                "id": 466452096,
-                "language": "C",
-                "license": "GPL-3.0",
-                "last_commit": "2026-10-26T11:08:30Z",
-                "open_issues": 20,
-                "owner": "wargio",
-                "repo": "naxsi",
-                "stars": 532,
-                "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
             },
@@ -1960,8 +1960,8 @@
                 "id": 448138162,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-23T13:58:01Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-30T14:51:07Z",
+                "open_issues": 10,
                 "owner": "myguard-labs",
                 "repo": "nginx-zstd-module",
                 "stars": 41,
@@ -2593,7 +2593,7 @@
                 "id": 1262837794,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-29T19:07:37Z",
+                "last_commit": "2026-11-30T23:03:15Z",
                 "open_issues": 1,
                 "owner": "myguard-labs",
                 "repo": "nginx-error-abuse-module",
@@ -2641,7 +2641,7 @@
                 "id": 1262837794,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-29T19:07:37Z",
+                "last_commit": "2026-11-30T23:03:15Z",
                 "open_issues": 1,
                 "owner": "myguard-labs",
                 "repo": "nginx-error-abuse-module",
@@ -2689,8 +2689,8 @@
                 "id": 1272653477,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-29T09:31:32Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T00:03:59Z",
+                "open_issues": 5,
                 "owner": "myguard-labs",
                 "repo": "nginx-autocert-module",
                 "stars": 7,
@@ -2853,7 +2853,7 @@
                 "id": 1265374865,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-23T23:56:18Z",
+                "last_commit": "2026-11-30T23:44:29Z",
                 "open_issues": 2,
                 "owner": "myguard-labs",
                 "repo": "nginx-cache-turbo-module",
@@ -3027,8 +3027,8 @@
                 "id": 1277155838,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-23T14:10:36Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-30T15:00:36Z",
+                "open_issues": 15,
                 "owner": "myguard-labs",
                 "repo": "nginx-strip-filter-module",
                 "stars": 0,
@@ -3073,8 +3073,8 @@
                 "id": 1320142849,
                 "language": "Gherkin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T14:34:05Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T21:21:48Z",
+                "open_issues": 0,
                 "owner": "fabiocicerchia",
                 "repo": "nginx-modsecurity",
                 "stars": 0,
@@ -3117,7 +3117,7 @@
             "open_issues": 41,
             "owner": "nginx",
             "repo": "ngx-rust",
-            "stars": 929,
+            "stars": 931,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3269,7 +3269,7 @@
                 "open_issues": 16,
                 "owner": "bungle",
                 "repo": "lua-resty-template",
-                "stars": 924,
+                "stars": 923,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -4656,8 +4656,8 @@
                 "id": 1320135410,
                 "language": "Lua",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T10:34:01Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-30T21:22:34Z",
+                "open_issues": 2,
                 "owner": "fabiocicerchia",
                 "repo": "nginx-lua-waf-kit",
                 "stars": 1,
@@ -4695,8 +4695,8 @@
             "id": 296727267,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T03:21:40Z",
-            "open_issues": 14,
+            "last_commit": "2026-11-30T00:05:00Z",
+            "open_issues": 17,
             "owner": "nginx",
             "repo": "nginx-s3-gateway",
             "stars": 766,
@@ -4936,11 +4936,11 @@
             "id": 114938943,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T21:32:11Z",
-            "open_issues": 833,
+            "last_commit": "2026-11-30T13:04:39Z",
+            "open_issues": 832,
             "owner": "NginxProxyManager",
             "repo": "nginx-proxy-manager",
-            "stars": 34918,
+            "stars": 34920,
             "topics": [
               "nginx",
               "nginx-proxy"
@@ -4964,7 +4964,7 @@
             "open_issues": 70,
             "owner": "digitalocean",
             "repo": "nginxconfig.io",
-            "stars": 28233,
+            "stars": 28230,
             "topics": [
               "cdn",
               "digitalocean",
@@ -5002,11 +5002,11 @@
             "id": 19463625,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T16:53:43Z",
+            "last_commit": "2026-11-30T07:28:24Z",
             "open_issues": 333,
             "owner": "nginx-proxy",
             "repo": "nginx-proxy",
-            "stars": 19950,
+            "stars": 19949,
             "topics": [
               "docker",
               "docker-gen",
@@ -5074,7 +5074,7 @@
             "open_issues": 1,
             "owner": "h5bp",
             "repo": "server-configs-nginx",
-            "stars": 11566,
+            "stars": 11565,
             "topics": [
               "best-practices",
               "config",
@@ -5099,11 +5099,11 @@
             "id": 203456148,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T08:03:57Z",
-            "open_issues": 196,
+            "last_commit": "2026-11-30T18:20:18Z",
+            "open_issues": 198,
             "owner": "bunkerity",
             "repo": "bunkerweb",
-            "stars": 11337,
+            "stars": 11340,
             "topics": [
               "antibot",
               "cybersecurity",
@@ -5187,11 +5187,11 @@
             "id": 487797390,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T08:55:48Z",
+            "last_commit": "2026-11-30T23:32:26Z",
             "open_issues": 19,
             "owner": "ZoeyVid",
             "repo": "NPMplus",
-            "stars": 2494,
+            "stars": 2496,
             "topics": [
               "nginx",
               "nginx-php",
@@ -5285,7 +5285,7 @@
             "open_issues": 0,
             "owner": "dvershinin",
             "repo": "gixy",
-            "stars": 1197,
+            "stars": 1196,
             "topics": [
               "checker",
               "configuration",
@@ -5593,8 +5593,8 @@
             "id": 269451950,
             "language": "Dockerfile",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T00:02:10Z",
-            "open_issues": 24,
+            "last_commit": "2026-12-01T00:02:16Z",
+            "open_issues": 23,
             "owner": "fabiocicerchia",
             "repo": "nginx-lua",
             "stars": 228,
@@ -5703,32 +5703,6 @@
         },
         {
           "node_type": "item",
-          "title": "build-nginx",
-          "description": "An nginx build tool to really simplify downloading and building specific versions of nginx with different core and 3rd-party modules.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Fetches nginx and any optional third-party modules and dependencies you specify, such as openssl and PCRE and then configures and builds.",
-            "homepage": null,
-            "id": 107274926,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-06-03T14:09:27Z",
-            "open_issues": 0,
-            "owner": "jaygooby",
-            "repo": "build-nginx",
-            "stars": 54,
-            "topics": [
-              "3rd-party-modules",
-              "build-tool",
-              "configuration",
-              "nginx"
-            ]
-          },
-          "first_seen": "2026-08-28T21:22:28.977Z"
-        },
-        {
-          "node_type": "item",
           "title": "Corvus",
           "description": "Self-hosted web gateway based on OpenResty: reverse proxy with an Nginx Proxy Manager-style console, Let's Encrypt, WAF rules, automatic bans, bot challenge and a waiting room, in one container.",
           "children": [],
@@ -5739,11 +5713,11 @@
             "id": 1444438859,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T13:43:36Z",
-            "open_issues": 13,
+            "last_commit": "2026-11-30T12:49:42Z",
+            "open_issues": 25,
             "owner": "corvus-gateway",
             "repo": "corvus",
-            "stars": 47,
+            "stars": 57,
             "topics": [
               "bot-protection",
               "ddos-protection",
@@ -5768,6 +5742,32 @@
             ]
           },
           "first_seen": "2026-11-17T19:50:29.344Z"
+        },
+        {
+          "node_type": "item",
+          "title": "build-nginx",
+          "description": "An nginx build tool to really simplify downloading and building specific versions of nginx with different core and 3rd-party modules.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Fetches nginx and any optional third-party modules and dependencies you specify, such as openssl and PCRE and then configures and builds.",
+            "homepage": null,
+            "id": 107274926,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-06-03T14:09:27Z",
+            "open_issues": 0,
+            "owner": "jaygooby",
+            "repo": "build-nginx",
+            "stars": 54,
+            "topics": [
+              "3rd-party-modules",
+              "build-tool",
+              "configuration",
+              "nginx"
+            ]
+          },
+          "first_seen": "2026-08-28T21:22:28.977Z"
         },
         {
           "node_type": "item",
@@ -5806,7 +5806,7 @@
             "open_issues": 4,
             "owner": "spcaeo",
             "repo": "skald",
-            "stars": 31,
+            "stars": 33,
             "topics": [
               "ai-analytics",
               "ai-crawlers",
@@ -5944,11 +5944,11 @@
             "id": 1117603128,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T00:35:27Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-30T09:56:44Z",
+            "open_issues": 7,
             "owner": "Perkybeet",
             "repo": "noust",
-            "stars": 8,
+            "stars": 9,
             "topics": [
               "cli",
               "control-panel",
@@ -5986,7 +5986,7 @@
             "id": 1454403514,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T03:23:50Z",
+            "last_commit": "2026-11-30T03:26:27Z",
             "open_issues": 0,
             "owner": "moonetix",
             "repo": "datacenter-ip-ranges",
@@ -6374,7 +6374,7 @@
             "open_issues": 542,
             "owner": "taobao",
             "repo": "nginx-book",
-            "stars": 6956,
+            "stars": 6955,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -6451,7 +6451,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:13:56.003Z",
+    "last_updated": "2026-12-01T00:04:17.725Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Nginx distributions, 3rd party modules, Active developers, etc. :octocat:  ",
@@ -6460,7 +6460,7 @@
       "language": "C",
       "license": null,
       "last_commit": "2026-11-28T01:14:52Z",
-      "open_issues": 6,
+      "open_issues": 7,
       "owner": "agile6v",
       "repo": "awesome-nginx",
       "stars": 1303,
