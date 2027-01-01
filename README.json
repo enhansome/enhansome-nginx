@@ -15,11 +15,11 @@
             "id": 480080,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T02:46:03Z",
-            "open_issues": 325,
+            "last_commit": "2026-12-31T07:22:52Z",
+            "open_issues": 307,
             "owner": "openresty",
             "repo": "openresty",
-            "stars": 14192,
+            "stars": 14285,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -36,11 +36,11 @@
             "id": 3784017,
             "language": "C",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-02T06:02:58Z",
-            "open_issues": 497,
+            "last_commit": "2026-12-30T10:26:59Z",
+            "open_issues": 488,
             "owner": "alibaba",
             "repo": "tengine",
-            "stars": 13441,
+            "stars": 13481,
             "topics": [
               "forward-proxy",
               "health-check",
@@ -73,11 +73,11 @@
             "id": 557753836,
             "language": "C",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-28T08:23:11Z",
-            "open_issues": 48,
+            "last_commit": "2026-12-31T08:23:06Z",
+            "open_issues": 49,
             "owner": "webserver-llc",
             "repo": "angie",
-            "stars": 2634,
+            "stars": 2656,
             "topics": [
               "adc",
               "apache",
@@ -110,11 +110,11 @@
             "id": 613829,
             "language": "C",
             "license": null,
-            "last_commit": "2026-11-30T14:29:20Z",
-            "open_issues": 393,
+            "last_commit": "2026-12-28T04:14:28Z",
+            "open_issues": 392,
             "owner": "openresty",
             "repo": "lua-nginx-module",
-            "stars": 11802,
+            "stars": 11805,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -159,11 +159,11 @@
             "id": 4246391,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-12-01T08:53:22Z",
-            "open_issues": 0,
+            "last_commit": "2027-01-01T13:33:30Z",
+            "open_issues": 5,
             "owner": "matsumotory",
             "repo": "ngx_mruby",
-            "stars": 997,
+            "stars": 998,
             "topics": [
               "mruby",
               "nginx",
@@ -216,7 +216,7 @@
             "open_issues": 18,
             "owner": "Kong",
             "repo": "ngx_wasm_module",
-            "stars": 141,
+            "stars": 142,
             "topics": [
               "assemblyscript",
               "go",
@@ -250,11 +250,11 @@
                 "id": 480080,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T02:46:03Z",
-                "open_issues": 325,
+                "last_commit": "2026-12-31T07:22:52Z",
+                "open_issues": 307,
                 "owner": "openresty",
                 "repo": "openresty",
-                "stars": 14192,
+                "stars": 14285,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -272,10 +272,10 @@
                 "language": "C",
                 "license": "BSD-2-Clause",
                 "last_commit": "2024-12-24T10:28:38Z",
-                "open_issues": 1158,
+                "open_issues": 1160,
                 "owner": "arut",
                 "repo": "nginx-rtmp-module",
-                "stars": 14023,
+                "stars": 14017,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -292,11 +292,11 @@
                 "id": 613829,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-30T14:29:20Z",
-                "open_issues": 393,
+                "last_commit": "2026-12-28T04:14:28Z",
+                "open_issues": 392,
                 "owner": "openresty",
                 "repo": "lua-nginx-module",
-                "stars": 11802,
+                "stars": 11805,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -317,7 +317,7 @@
                 "open_issues": 353,
                 "owner": "apache",
                 "repo": "incubator-pagespeed-ngx",
-                "stars": 4324,
+                "stars": 4316,
                 "topics": [
                   "pagespeed"
                 ]
@@ -336,11 +336,11 @@
                 "id": 30759499,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-19T16:01:54Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-24T23:06:56Z",
+                "open_issues": 13,
                 "owner": "vozlt",
                 "repo": "nginx-module-vts",
-                "stars": 3509,
+                "stars": 3513,
                 "topics": [
                   "c",
                   "monitoring",
@@ -368,7 +368,7 @@
                 "open_issues": 37,
                 "owner": "cuber",
                 "repo": "ngx_http_google_filter_module",
-                "stars": 3343,
+                "stars": 3341,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -386,10 +386,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-15T18:13:18Z",
-                "open_issues": 134,
+                "open_issues": 143,
                 "owner": "slact",
                 "repo": "nchan",
-                "stars": 3065,
+                "stars": 3064,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -410,7 +410,7 @@
                 "open_issues": 25,
                 "owner": "winshining",
                 "repo": "nginx-http-flv-module",
-                "stars": 2927,
+                "stars": 2926,
                 "topics": [
                   "aac",
                   "chunked-transmission",
@@ -435,6 +435,27 @@
             },
             {
               "node_type": "item",
+              "title": "ngx_brotli",
+              "description": "NGINX module for Brotli compression.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "NGINX module for Brotli compression",
+                "homepage": null,
+                "id": 43982690,
+                "language": "C",
+                "license": "BSD-2-Clause",
+                "last_commit": "2026-10-22T08:37:21Z",
+                "open_issues": 43,
+                "owner": "google",
+                "repo": "ngx_brotli",
+                "stars": 2251,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T18:53:58.825Z"
+            },
+            {
+              "node_type": "item",
               "title": "nginx-push-stream-module",
               "description": "A pure stream http push technology for your Nginx setup. Comet made easy and really scalable.",
               "children": [],
@@ -449,7 +470,7 @@
                 "open_issues": 16,
                 "owner": "wandenberg",
                 "repo": "nginx-push-stream-module",
-                "stars": 2227,
+                "stars": 2224,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -470,7 +491,7 @@
                 "open_issues": 178,
                 "owner": "yaoweibin",
                 "repo": "nginx_upstream_check_module",
-                "stars": 2160,
+                "stars": 2161,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -488,10 +509,10 @@
                 "language": "C",
                 "license": "BSD-2-Clause",
                 "last_commit": "2024-08-18T12:49:19Z",
-                "open_issues": 31,
+                "open_issues": 32,
                 "owner": "chobits",
                 "repo": "ngx_http_proxy_connect_module",
-                "stars": 1976,
+                "stars": 1974,
                 "topics": [
                   "forward-proxy",
                   "http-tunnel",
@@ -513,11 +534,11 @@
                 "id": 37931803,
                 "language": "Perl",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T21:08:26Z",
-                "open_issues": 86,
+                "last_commit": "2026-12-30T16:59:57Z",
+                "open_issues": 80,
                 "owner": "owasp-modsecurity",
                 "repo": "ModSecurity-nginx",
-                "stars": 1867,
+                "stars": 1870,
                 "topics": [
                   "libmodsecurity",
                   "modsecurity",
@@ -541,11 +562,11 @@
                 "id": 374483,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-19T01:12:28Z",
+                "last_commit": "2026-12-10T02:17:08Z",
                 "open_issues": 52,
                 "owner": "openresty",
                 "repo": "headers-more-nginx-module",
-                "stars": 1785,
+                "stars": 1789,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -583,11 +604,11 @@
                 "id": 318905,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-10-24T12:32:48Z",
+                "last_commit": "2026-12-10T02:05:12Z",
                 "open_issues": 32,
                 "owner": "openresty",
                 "repo": "echo-nginx-module",
-                "stars": 1193,
+                "stars": 1194,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -605,10 +626,10 @@
                 "language": "C",
                 "license": "BSD-2-Clause",
                 "last_commit": "2024-04-02T21:25:17Z",
-                "open_issues": 11,
+                "open_issues": 12,
                 "owner": "leev",
                 "repo": "ngx_http_geoip2_module",
-                "stars": 1144,
+                "stars": 1150,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -678,7 +699,7 @@
                 "open_issues": 4,
                 "owner": "vision5",
                 "repo": "ngx_devel_kit",
-                "stars": 1028,
+                "stars": 1029,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -699,7 +720,7 @@
                 "open_issues": 56,
                 "owner": "fdintino",
                 "repo": "nginx-upload-module",
-                "stars": 1005,
+                "stars": 1007,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -716,11 +737,11 @@
                 "id": 4246391,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-12-01T08:53:22Z",
-                "open_issues": 0,
+                "last_commit": "2027-01-01T13:33:30Z",
+                "open_issues": 5,
                 "owner": "matsumotory",
                 "repo": "ngx_mruby",
-                "stars": 997,
+                "stars": 998,
                 "topics": [
                   "mruby",
                   "nginx",
@@ -745,7 +766,7 @@
                 "open_issues": 43,
                 "owner": "aperezdc",
                 "repo": "ngx-fancyindex",
-                "stars": 951,
+                "stars": 948,
                 "topics": [
                   "c",
                   "indexes",
@@ -767,11 +788,11 @@
                 "id": 1167878,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-23T05:01:47Z",
+                "last_commit": "2026-12-10T02:17:24Z",
                 "open_issues": 28,
                 "owner": "openresty",
                 "repo": "redis2-nginx-module",
-                "stars": 902,
+                "stars": 903,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -834,7 +855,7 @@
                 "open_issues": 54,
                 "owner": "mdirolf",
                 "repo": "nginx-gridfs",
-                "stars": 783,
+                "stars": 782,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -851,11 +872,11 @@
                 "id": 3093005,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-12T08:45:55Z",
+                "last_commit": "2026-12-23T17:42:09Z",
                 "open_issues": 3,
                 "owner": "kvspb",
                 "repo": "nginx-auth-ldap",
-                "stars": 759,
+                "stars": 760,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -914,12 +935,17 @@
                 "id": 466452096,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-26T11:08:30Z",
-                "open_issues": 20,
+                "last_commit": "2026-12-06T22:07:13Z",
+                "open_issues": 11,
                 "owner": "wargio",
                 "repo": "naxsi",
-                "stars": 534,
-                "topics": []
+                "stars": 536,
+                "topics": [
+                  "naxsi",
+                  "nginx",
+                  "security",
+                  "waf"
+                ]
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
             },
@@ -962,7 +988,7 @@
                 "language": "C",
                 "license": "BSD-2-Clause",
                 "last_commit": "2024-05-18T05:45:42Z",
-                "open_issues": 33,
+                "open_issues": 34,
                 "owner": "arut",
                 "repo": "nginx-dav-ext-module",
                 "stars": 511,
@@ -986,7 +1012,7 @@
                 "open_issues": 26,
                 "owner": "gnosek",
                 "repo": "nginx-upstream-fair",
-                "stars": 491,
+                "stars": 490,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -1003,7 +1029,7 @@
                 "id": 658456,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-23T05:01:22Z",
+                "last_commit": "2026-12-10T02:09:59Z",
                 "open_issues": 28,
                 "owner": "openresty",
                 "repo": "srcache-nginx-module",
@@ -1095,11 +1121,11 @@
                 "id": 498791,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-19T06:30:10Z",
+                "last_commit": "2026-12-10T03:05:06Z",
                 "open_issues": 18,
                 "owner": "openresty",
                 "repo": "set-misc-nginx-module",
-                "stars": 401,
+                "stars": 402,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -1116,7 +1142,7 @@
                 "id": 386256,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-24T12:46:13Z",
+                "last_commit": "2026-12-10T02:02:57Z",
                 "open_issues": 14,
                 "owner": "openresty",
                 "repo": "drizzle-nginx-module",
@@ -1218,31 +1244,6 @@
             },
             {
               "node_type": "item",
-              "title": "zstd-nginx-module",
-              "description": "Nginx modules for the Zstandard compression.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Nginx modules for the Zstandard compression",
-                "homepage": null,
-                "id": 152521348,
-                "language": "C",
-                "license": "BSD-2-Clause",
-                "last_commit": "2025-10-30T10:25:14Z",
-                "open_issues": 29,
-                "owner": "tokers",
-                "repo": "zstd-nginx-module",
-                "stars": 257,
-                "topics": [
-                  "nginx",
-                  "nginx-module",
-                  "zstd"
-                ]
-              },
-              "first_seen": "2026-08-28T21:22:28.977Z"
-            },
-            {
-              "node_type": "item",
               "title": "nginx-tfs",
               "description": "An Asynchronous Nginx module providing a RESTful API for TFS (Taobao File System).",
               "children": [],
@@ -1264,6 +1265,31 @@
             },
             {
               "node_type": "item",
+              "title": "zstd-nginx-module",
+              "description": "Nginx modules for the Zstandard compression.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Nginx modules for the Zstandard compression",
+                "homepage": null,
+                "id": 152521348,
+                "language": "C",
+                "license": "BSD-2-Clause",
+                "last_commit": "2025-10-30T10:25:14Z",
+                "open_issues": 29,
+                "owner": "tokers",
+                "repo": "zstd-nginx-module",
+                "stars": 255,
+                "topics": [
+                  "nginx",
+                  "nginx-module",
+                  "zstd"
+                ]
+              },
+              "first_seen": "2026-08-28T21:22:28.977Z"
+            },
+            {
+              "node_type": "item",
               "title": "nginx-http-sysguard",
               "description": "A Nginx module to protect servers when system load or memory use goes too high.",
               "children": [],
@@ -1278,7 +1304,7 @@
                 "open_issues": 5,
                 "owner": "alibaba",
                 "repo": "nginx-http-sysguard",
-                "stars": 254,
+                "stars": 253,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -1350,11 +1376,11 @@
                 "id": 382367,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-23T05:01:56Z",
+                "last_commit": "2026-12-10T02:09:34Z",
                 "open_issues": 11,
                 "owner": "openresty",
                 "repo": "memc-nginx-module",
-                "stars": 210,
+                "stars": 211,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -1392,7 +1418,7 @@
                 "id": 669625,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-25T11:34:10Z",
+                "last_commit": "2026-12-10T02:08:20Z",
                 "open_issues": 18,
                 "owner": "openresty",
                 "repo": "encrypted-session-nginx-module",
@@ -1434,11 +1460,11 @@
                 "id": 468617,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-23T04:05:05Z",
+                "last_commit": "2026-12-10T02:09:42Z",
                 "open_issues": 5,
                 "owner": "openresty",
                 "repo": "rds-json-nginx-module",
-                "stars": 154,
+                "stars": 155,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -1455,7 +1481,7 @@
                 "id": 481928,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-23T05:01:01Z",
+                "last_commit": "2026-12-10T02:05:19Z",
                 "open_issues": 2,
                 "owner": "openresty",
                 "repo": "xss-nginx-module",
@@ -1568,7 +1594,7 @@
                 "id": 168027028,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-06-13T07:07:30Z",
+                "last_commit": "2026-12-10T04:49:29Z",
                 "open_issues": 5,
                 "owner": "GetPageSpeed",
                 "repo": "ngx_security_headers",
@@ -1666,7 +1692,7 @@
                 "open_issues": 7,
                 "owner": "whatvn",
                 "repo": "ngx_http_estreaming_module",
-                "stars": 91,
+                "stars": 92,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -1750,7 +1776,7 @@
                 "open_issues": 1,
                 "owner": "nginx-modules",
                 "repo": "ngx_http_hmac_secure_link_module",
-                "stars": 79,
+                "stars": 80,
                 "topics": [
                   "authentication",
                   "blake2",
@@ -1799,6 +1825,34 @@
             },
             {
               "node_type": "item",
+              "title": "ip2location-nginx",
+              "description": "Official IP2Location module that looks up the geographic location of IPv4 and IPv6 addresses and works with the free IP2Location LITE database.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "This is IP2Location Nginx module that enables the user to find the country, region (state), city, latitude, longitude, zip code, time zone, ISP, domain name, connection type, area code, weather, mobile network, elevation, usage type, address type and IAB category by IP address or hostname originates from.",
+                "homepage": "http://www.ip2location.com",
+                "id": 78709857,
+                "language": "C",
+                "license": "MIT",
+                "last_commit": "2026-07-30T07:27:55Z",
+                "open_issues": 0,
+                "owner": "ip2location",
+                "repo": "ip2location-nginx",
+                "stars": 72,
+                "topics": [
+                  "geolocation",
+                  "ip-database",
+                  "ip-geolocation",
+                  "ip-lookup",
+                  "ip2location",
+                  "nginx"
+                ]
+              },
+              "first_seen": "2027-01-01T18:53:58.825Z"
+            },
+            {
+              "node_type": "item",
               "title": "nginx-backtrace",
               "description": "A Nginx module to dump backtrace when a worker process exits abnormally.",
               "children": [],
@@ -1830,7 +1884,7 @@
                 "id": 510988,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-25T10:07:42Z",
+                "last_commit": "2026-12-10T02:05:23Z",
                 "open_issues": 2,
                 "owner": "openresty",
                 "repo": "array-var-nginx-module",
@@ -1904,6 +1958,34 @@
             },
             {
               "node_type": "item",
+              "title": "nginx-zstd-module",
+              "description": "Zstandard (zstd) compression and decompression filters for nginx responses.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "ZTSD Compression for NGINX/Angie, fixed and tested",
+                "homepage": "https://deb.myguard.nl/articles/zstd-nginx-module-bugs-fixed/",
+                "id": 448138162,
+                "language": "C",
+                "license": "BSD-2-Clause",
+                "last_commit": "2027-01-01T18:37:46Z",
+                "open_issues": 2,
+                "owner": "myguard-labs",
+                "repo": "nginx-zstd-module",
+                "stars": 47,
+                "topics": [
+                  "angie",
+                  "compression",
+                  "hardened",
+                  "myguard",
+                  "nginx",
+                  "zstd"
+                ]
+              },
+              "first_seen": "2026-08-28T21:22:28.977Z"
+            },
+            {
+              "node_type": "item",
               "title": "nginx_ipset_blacklist",
               "description": "nginx module to use linux netfilter ipsets as blacklists.",
               "children": [],
@@ -1945,34 +2027,6 @@
                 "repo": "nginx-markdown-module",
                 "stars": 43,
                 "topics": []
-              },
-              "first_seen": "2026-08-28T21:22:28.977Z"
-            },
-            {
-              "node_type": "item",
-              "title": "nginx-zstd-module",
-              "description": "Zstandard (zstd) compression and decompression filters for nginx responses.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "ZTSD Compression for NGINX/Angie, fixed and tested",
-                "homepage": "https://deb.myguard.nl/articles/zstd-nginx-module-bugs-fixed/",
-                "id": 448138162,
-                "language": "C",
-                "license": "BSD-2-Clause",
-                "last_commit": "2026-11-30T14:51:07Z",
-                "open_issues": 10,
-                "owner": "myguard-labs",
-                "repo": "nginx-zstd-module",
-                "stars": 41,
-                "topics": [
-                  "angie",
-                  "compression",
-                  "hardened",
-                  "myguard",
-                  "nginx",
-                  "zstd"
-                ]
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
             },
@@ -2064,6 +2118,36 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ip2proxy-nginx",
+              "description": "Official IP2Proxy module that detects proxies, VPNs and Tor exit nodes from IPv4 and IPv6 addresses; the free IP2Proxy LITE database covers public proxies, web proxies and Tor.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A IP2Proxy module for Nginx HTTP server.",
+                "homepage": "https://www.ip2location.com",
+                "id": 91553162,
+                "language": "C",
+                "license": "MIT",
+                "last_commit": "2025-12-31T03:20:56Z",
+                "open_issues": 0,
+                "owner": "ip2location",
+                "repo": "ip2proxy-nginx",
+                "stars": 29,
+                "topics": [
+                  "http-server",
+                  "ip2proxy",
+                  "nginx",
+                  "proxy-data",
+                  "proxy-database",
+                  "proxy-detection",
+                  "proxy-information",
+                  "vpn-detection"
+                ]
+              },
+              "first_seen": "2027-01-01T18:53:58.825Z"
             },
             {
               "node_type": "item",
@@ -2212,7 +2296,7 @@
                 "id": 2283707,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-19T06:30:24Z",
+                "last_commit": "2026-12-10T03:04:19Z",
                 "open_issues": 2,
                 "owner": "openresty",
                 "repo": "rds-csv-nginx-module",
@@ -2541,27 +2625,6 @@
             },
             {
               "node_type": "item",
-              "title": "url-protector-nginx-module",
-              "description": "Nginx module which adds ability to decrypt strings encrypted with xxtea algorithm.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "This module allow nginx to decrypt strings encrypted with xxtea algorithm. This is useful to hide actual URLs from client.",
-                "homepage": null,
-                "id": 104042864,
-                "language": "C",
-                "license": "MIT",
-                "last_commit": "2017-09-19T07:45:27Z",
-                "open_issues": 0,
-                "owner": "trax-retail",
-                "repo": "url-protector-nginx-module",
-                "stars": 10,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:22:28.977Z"
-            },
-            {
-              "node_type": "item",
               "title": "nginx-mod-so",
               "description": "nginx_mod_so is dynamic loadable module for Nginx.",
               "children": [],
@@ -2593,7 +2656,7 @@
                 "id": 1262837794,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-02T08:34:41Z",
+                "last_commit": "2026-12-30T20:23:07Z",
                 "open_issues": 1,
                 "owner": "myguard-labs",
                 "repo": "nginx-error-abuse-module",
@@ -2641,7 +2704,7 @@
                 "id": 1262837794,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-02T08:34:41Z",
+                "last_commit": "2026-12-30T20:23:07Z",
                 "open_issues": 1,
                 "owner": "myguard-labs",
                 "repo": "nginx-error-abuse-module",
@@ -2652,6 +2715,45 @@
                   "module",
                   "myguard",
                   "nginx"
+                ]
+              },
+              "first_seen": "2026-08-28T21:22:28.977Z"
+            },
+            {
+              "node_type": "item",
+              "title": "nginx-autocert-module",
+              "description": "Automatic TLS certificates built into nginx — ACME/Let's Encrypt issuance and renewal, with wildcard, IP-address certs and TLS-ALPN-01.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "nginx module to automate tls certificates with dual-certifate, wildcard, ip-cert, PQC/MTC.",
+                "homepage": "https://deb.myguard.nl/articles/nginx-autocert-module/",
+                "id": 1272653477,
+                "language": "C",
+                "license": "BSD-2-Clause",
+                "last_commit": "2027-01-01T18:40:06Z",
+                "open_issues": 0,
+                "owner": "myguard-labs",
+                "repo": "nginx-autocert-module",
+                "stars": 8,
+                "topics": [
+                  "acme",
+                  "angie",
+                  "dual-certificate",
+                  "ecdsa",
+                  "merkle",
+                  "merkle-tree",
+                  "merkle-tree-certificates",
+                  "merkletree",
+                  "ml-dsa",
+                  "mtc",
+                  "nginx",
+                  "post-quantum-cryptography",
+                  "pqc",
+                  "pqe",
+                  "tls",
+                  "wildcard-certificates",
+                  "x25519mlkem768"
                 ]
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -2679,31 +2781,26 @@
             },
             {
               "node_type": "item",
-              "title": "nginx-autocert-module",
-              "description": "Automatic TLS certificates built into nginx — ACME/Let's Encrypt issuance and renewal, with wildcard, IP-address certs and TLS-ALPN-01.",
+              "title": "nginx-cache-turbo-module",
+              "description": "Built-in full-page cache for nginx — a tiny Varnish living inside the worker.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "nginx module to automate certificates through the ACME protocol, with dual-certifate, wildcard and ip-cert  support",
-                "homepage": "https://deb.myguard.nl/articles/nginx-autocert-module/",
-                "id": 1272653477,
-                "language": "C",
+                "description": "Edge page cache for NGINX; shared-memory cache, stale-while-revalidate, probabilistic single-flight refresh",
+                "homepage": "https://deb.myguard.nl/articles/nginx-cache-turbo/",
+                "id": 1265374865,
+                "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-01T02:22:52Z",
-                "open_issues": 4,
+                "last_commit": "2027-01-01T18:21:16Z",
+                "open_issues": 1,
                 "owner": "myguard-labs",
-                "repo": "nginx-autocert-module",
-                "stars": 7,
+                "repo": "nginx-cache-turbo-module",
+                "stars": 6,
                 "topics": [
-                  "acme",
                   "angie",
-                  "dual-certificate",
-                  "ecdsa",
-                  "https",
-                  "nginx",
-                  "rsa",
-                  "tls",
-                  "wildcard-certificates"
+                  "caching",
+                  "module",
+                  "nginx"
                 ]
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -2773,29 +2870,30 @@
             },
             {
               "node_type": "item",
-              "title": "nginx-cache-turbo-module",
-              "description": "Built-in full-page cache for nginx — a tiny Varnish living inside the worker.",
+              "title": "nginx-xngin",
+              "description": "Dynamic module for nginx and Angie that offloads request and response inspection to an external agent.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Edge page cache for NGINX; shared-memory cache, stale-while-revalidate, probabilistic single-flight refresh",
-                "homepage": "https://deb.myguard.nl/articles/nginx-cache-turbo/",
-                "id": 1265374865,
+                "description": "Offload NGINX decisions to external agents",
+                "homepage": null,
+                "id": 1454551738,
                 "language": "Python",
-                "license": "BSD-2-Clause",
-                "last_commit": "2026-12-02T08:41:53Z",
-                "open_issues": 0,
-                "owner": "myguard-labs",
-                "repo": "nginx-cache-turbo-module",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-29T20:21:40Z",
+                "open_issues": 3,
+                "owner": "ne4u",
+                "repo": "nginx-xngin",
                 "stars": 4,
                 "topics": [
-                  "angie",
-                  "caching",
-                  "module",
-                  "nginx"
+                  "agents",
+                  "decision-making",
+                  "engine",
+                  "nginx",
+                  "nginx-module"
                 ]
               },
-              "first_seen": "2026-08-28T21:22:28.977Z"
+              "first_seen": "2027-01-01T18:53:58.825Z"
             },
             {
               "node_type": "item",
@@ -2850,9 +2948,9 @@
                 "homepage": null,
                 "id": 1277439463,
                 "language": "C",
-                "license": "MIT",
-                "last_commit": "2026-08-10T18:00:40Z",
-                "open_issues": 2,
+                "license": "BSD-2-Clause",
+                "last_commit": "2026-12-30T22:31:53Z",
+                "open_issues": 1,
                 "owner": "myguard-labs",
                 "repo": "nginx-http-sentinel-module",
                 "stars": 3,
@@ -2933,7 +3031,7 @@
                 "language": "C",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-10-15T08:29:42Z",
-                "open_issues": 1,
+                "open_issues": 5,
                 "owner": "studio-vitalyn",
                 "repo": "ngx-tcp-fingerprint",
                 "stars": 2,
@@ -2967,6 +3065,67 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
+            },
+            {
+              "node_type": "item",
+              "title": "nginx-autocompression-module",
+              "description": "Deflate-zlibng-brotli-zstd on automatic (based on load/cpu/traffic/browser), witch BREACH guards.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Adaptive, dynamic and resource-aware HTTP compression for NGINX with deflate, zlib-ng brotli and zstd",
+                "homepage": "https://deb.myguard.nl/nginx-modules",
+                "id": 1510725589,
+                "language": "Python",
+                "license": "BSD-2-Clause",
+                "last_commit": "2027-01-01T18:43:37Z",
+                "open_issues": 1,
+                "owner": "myguard-labs",
+                "repo": "nginx-autocompress-module",
+                "stars": 1,
+                "topics": [
+                  "adaptive",
+                  "angie",
+                  "brotli",
+                  "deflate",
+                  "dynamic",
+                  "gzip",
+                  "nginx",
+                  "nginx-modul",
+                  "rust",
+                  "set-and-forget",
+                  "zlib",
+                  "zlib-ng",
+                  "zstd"
+                ]
+              },
+              "first_seen": "2027-01-01T18:53:58.825Z"
+            },
+            {
+              "node_type": "item",
+              "title": "nginx-filter-zlibng-module",
+              "description": "improved zlib/gzip compression, instead of the zlib-ng patch.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "nginx compression module: gzip responses with zlib-ng 2.x, without patching nginx",
+                "homepage": "https://deb.myguard.nl/nginx-modules/",
+                "id": 1507227351,
+                "language": "Python",
+                "license": "BSD-2-Clause",
+                "last_commit": "2026-12-30T19:27:15Z",
+                "open_issues": 0,
+                "owner": "myguard-labs",
+                "repo": "nginx-filter-zlibng2-module",
+                "stars": 1,
+                "topics": [
+                  "angie",
+                  "compression",
+                  "nginx",
+                  "zlib-ng"
+                ]
+              },
+              "first_seen": "2027-01-01T18:53:58.825Z"
             },
             {
               "node_type": "item",
@@ -3027,8 +3186,8 @@
                 "id": 1277155838,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-30T15:00:36Z",
-                "open_issues": 15,
+                "last_commit": "2026-12-30T22:38:19Z",
+                "open_issues": 0,
                 "owner": "myguard-labs",
                 "repo": "nginx-strip-filter-module",
                 "stars": 0,
@@ -3052,7 +3211,7 @@
                 "id": 1337836980,
                 "language": "C",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-23T16:43:18Z",
+                "last_commit": "2026-12-12T04:25:13Z",
                 "open_issues": 0,
                 "owner": "coalaura",
                 "repo": "nwall",
@@ -3073,7 +3232,7 @@
                 "id": 1320142849,
                 "language": "Gherkin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:21:48Z",
+                "last_commit": "2026-12-22T19:36:17Z",
                 "open_issues": 0,
                 "owner": "fabiocicerchia",
                 "repo": "nginx-modsecurity",
@@ -3113,11 +3272,11 @@
             "id": 100082295,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T05:45:50Z",
-            "open_issues": 41,
+            "last_commit": "2027-01-01T06:00:25Z",
+            "open_issues": 47,
             "owner": "nginx",
             "repo": "ngx-rust",
-            "stars": 931,
+            "stars": 937,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3134,7 +3293,7 @@
             "id": 1412976379,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:39:07Z",
+            "last_commit": "2026-12-26T18:50:58Z",
             "open_issues": 0,
             "owner": "M-Compressors",
             "repo": "ngx_mbrotli",
@@ -3162,8 +3321,8 @@
             "id": 1419214661,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:38:52Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-30T15:53:50Z",
+            "open_issues": 3,
             "owner": "M-Compressors",
             "repo": "ngx_mzstd",
             "stars": 2,
@@ -3197,7 +3356,7 @@
                 "open_issues": 84,
                 "owner": "loveshell",
                 "repo": "ngx_lua_waf",
-                "stars": 4018,
+                "stars": 4017,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3214,11 +3373,11 @@
                 "id": 13468660,
                 "language": "Lua",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-23T10:47:13Z",
+                "last_commit": "2026-12-08T12:56:42Z",
                 "open_issues": 42,
                 "owner": "ledgetech",
                 "repo": "lua-resty-http",
-                "stars": 2076,
+                "stars": 2077,
                 "topics": [
                   "http",
                   "http-client",
@@ -3244,7 +3403,7 @@
                 "id": 3366743,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-10-23T05:02:44Z",
+                "last_commit": "2026-12-10T02:30:23Z",
                 "open_issues": 75,
                 "owner": "openresty",
                 "repo": "lua-resty-redis",
@@ -3269,7 +3428,7 @@
                 "open_issues": 16,
                 "owner": "bungle",
                 "repo": "lua-resty-template",
-                "stars": 923,
+                "stars": 921,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3286,11 +3445,11 @@
                 "id": 9782547,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-12-02T05:38:58Z",
-                "open_issues": 72,
+                "last_commit": "2026-12-28T15:26:53Z",
+                "open_issues": 69,
                 "owner": "openresty",
                 "repo": "lua-resty-core",
-                "stars": 855,
+                "stars": 858,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3311,7 +3470,7 @@
                 "open_issues": 83,
                 "owner": "doujiang24",
                 "repo": "lua-resty-kafka",
-                "stars": 813,
+                "stars": 814,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3328,11 +3487,11 @@
                 "id": 3420775,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-06-20T14:42:27Z",
+                "last_commit": "2026-12-10T03:41:05Z",
                 "open_issues": 55,
                 "owner": "openresty",
                 "repo": "lua-resty-mysql",
-                "stars": 727,
+                "stars": 728,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3349,7 +3508,7 @@
                 "id": 16270774,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-10-23T05:02:19Z",
+                "last_commit": "2026-12-10T02:09:02Z",
                 "open_issues": 47,
                 "owner": "openresty",
                 "repo": "lua-resty-upstream-healthcheck",
@@ -3374,7 +3533,7 @@
                 "open_issues": 37,
                 "owner": "SkyLothar",
                 "repo": "lua-resty-jwt",
-                "stars": 538,
+                "stars": 537,
                 "topics": [
                   "jwt",
                   "lua",
@@ -3396,11 +3555,11 @@
                 "id": 12722647,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-10-23T11:20:55Z",
+                "last_commit": "2026-12-10T02:09:11Z",
                 "open_issues": 32,
                 "owner": "openresty",
                 "repo": "lua-resty-websocket",
-                "stars": 524,
+                "stars": 525,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3417,11 +3576,11 @@
                 "id": 15853845,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-23T05:02:07Z",
+                "last_commit": "2026-12-10T02:09:27Z",
                 "open_issues": 27,
                 "owner": "openresty",
                 "repo": "lua-upstream-nginx-module",
-                "stars": 512,
+                "stars": 511,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3459,11 +3618,11 @@
                 "id": 19296238,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-11-19T06:31:11Z",
-                "open_issues": 16,
+                "last_commit": "2026-12-10T03:02:54Z",
+                "open_issues": 15,
                 "owner": "openresty",
                 "repo": "lua-resty-lrucache",
-                "stars": 461,
+                "stars": 462,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3480,7 +3639,7 @@
                 "id": 3560530,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-10-23T05:02:28Z",
+                "last_commit": "2026-12-10T02:08:47Z",
                 "open_issues": 26,
                 "owner": "openresty",
                 "repo": "lua-resty-string",
@@ -3501,7 +3660,7 @@
                 "id": 3386972,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-10-23T05:02:23Z",
+                "last_commit": "2026-12-10T02:08:54Z",
                 "open_issues": 19,
                 "owner": "openresty",
                 "repo": "lua-resty-upload",
@@ -3543,8 +3702,8 @@
                 "id": 20531891,
                 "language": "Lua",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-01T21:15:48Z",
-                "open_issues": 31,
+                "last_commit": "2026-12-15T15:20:21Z",
+                "open_issues": 27,
                 "owner": "bungle",
                 "repo": "lua-resty-session",
                 "stars": 341,
@@ -3564,7 +3723,7 @@
                 "id": 5268553,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-10-23T11:22:17Z",
+                "last_commit": "2026-12-10T02:08:27Z",
                 "open_issues": 17,
                 "owner": "openresty",
                 "repo": "lua-resty-dns",
@@ -3585,7 +3744,7 @@
                 "id": 13136767,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-11-19T02:01:10Z",
+                "last_commit": "2026-12-10T02:08:34Z",
                 "open_issues": 9,
                 "owner": "openresty",
                 "repo": "lua-resty-lock",
@@ -3627,7 +3786,7 @@
                 "id": 3334760,
                 "language": "Lua",
                 "license": null,
-                "last_commit": "2026-11-10T02:35:14Z",
+                "last_commit": "2026-12-10T02:08:43Z",
                 "open_issues": 8,
                 "owner": "openresty",
                 "repo": "lua-resty-memcached",
@@ -3694,7 +3853,7 @@
                 "open_issues": 1,
                 "owner": "torhve",
                 "repo": "LuaWeb",
-                "stars": 180,
+                "stars": 179,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:22:28.977Z"
@@ -3914,7 +4073,7 @@
                 "id": 1181501,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-05-14T00:29:52Z",
+                "last_commit": "2026-12-10T03:41:10Z",
                 "open_issues": 3,
                 "owner": "openresty",
                 "repo": "lua-redis-parser",
@@ -4338,7 +4497,7 @@
                 "id": 2295372,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-05-14T00:31:41Z",
+                "last_commit": "2026-12-10T03:40:35Z",
                 "open_issues": 1,
                 "owner": "openresty",
                 "repo": "lua-rds-parser",
@@ -4656,7 +4815,7 @@
                 "id": 1320135410,
                 "language": "Lua",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:22:34Z",
+                "last_commit": "2026-12-22T19:36:13Z",
                 "open_issues": 2,
                 "owner": "fabiocicerchia",
                 "repo": "nginx-lua-waf-kit",
@@ -4671,6 +4830,39 @@
                 ]
               },
               "first_seen": "2026-09-06T14:10:20.423Z"
+            },
+            {
+              "node_type": "item",
+              "title": "lua-resty-internetdata",
+              "description": "Looks up each visitor's IP address and passes the country and network upstream in headers, with rules to refuse visitors by country, ASN, Tor or VPN. Needs an InternetData API key, which is free for the country, network and Tor.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official InternetData library for OpenResty.",
+                "homepage": "https://internetdata.io",
+                "id": 1508592479,
+                "language": "Lua",
+                "license": "MIT",
+                "last_commit": "2026-12-28T07:28:21Z",
+                "open_issues": 0,
+                "owner": "internetdata",
+                "repo": "lua-resty-internetdata",
+                "stars": 0,
+                "topics": [
+                  "asn",
+                  "geoip",
+                  "internetdata",
+                  "ip-database",
+                  "ip-intelligence",
+                  "lua",
+                  "lua-resty",
+                  "luarocks",
+                  "nginx",
+                  "openresty",
+                  "opm"
+                ]
+              },
+              "first_seen": "2027-01-01T18:53:58.825Z"
             }
           ],
           "description": null,
@@ -4695,11 +4887,11 @@
             "id": 296727267,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T00:05:00Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-28T18:24:52Z",
+            "open_issues": 11,
             "owner": "nginx",
             "repo": "nginx-s3-gateway",
-            "stars": 766,
+            "stars": 773,
             "topics": [
               "docker",
               "gateway",
@@ -4721,11 +4913,11 @@
             "id": 150008354,
             "language": "JavaScript",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-06-25T16:54:39Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-24T04:41:45Z",
+            "open_issues": 10,
             "owner": "nginx",
             "repo": "njs-examples",
-            "stars": 694,
+            "stars": 692,
             "topics": [
               "javascript",
               "nginx",
@@ -4750,7 +4942,7 @@
             "open_issues": 23,
             "owner": "TuxInvader",
             "repo": "nginx-dns",
-            "stars": 223,
+            "stars": 222,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -4917,6 +5109,39 @@
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
+        },
+        {
+          "node_type": "item",
+          "title": "InternetData nginx module",
+          "description": "njs module that looks up each visitor's IP address and passes the country and network upstream in headers, with rules to refuse visitors by country, ASN, Tor or VPN. Needs an InternetData API key, which is free for the country, network and Tor.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Official InternetData module for nginx.",
+            "homepage": "https://internetdata.io",
+            "id": 1508592252,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-12-28T07:17:07Z",
+            "open_issues": 0,
+            "owner": "internetdata",
+            "repo": "nginx-plugin",
+            "stars": 0,
+            "topics": [
+              "access-control",
+              "asn",
+              "geoip",
+              "internetdata",
+              "ip-database",
+              "ip-intelligence",
+              "javascript",
+              "nginx",
+              "nginx-module",
+              "njs",
+              "reverse-proxy"
+            ]
+          },
+          "first_seen": "2027-01-01T18:53:58.825Z"
         }
       ],
       "title": "Njs Projects"
@@ -4936,11 +5161,11 @@
             "id": 114938943,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T13:04:39Z",
-            "open_issues": 832,
+            "last_commit": "2027-01-01T09:49:51Z",
+            "open_issues": 836,
             "owner": "NginxProxyManager",
             "repo": "nginx-proxy-manager",
-            "stars": 34937,
+            "stars": 35145,
             "topics": [
               "nginx",
               "nginx-proxy"
@@ -4964,7 +5189,7 @@
             "open_issues": 70,
             "owner": "digitalocean",
             "repo": "nginxconfig.io",
-            "stars": 28231,
+            "stars": 28215,
             "topics": [
               "cdn",
               "digitalocean",
@@ -5002,11 +5227,11 @@
             "id": 19463625,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T07:28:24Z",
-            "open_issues": 335,
+            "last_commit": "2026-12-30T12:03:33Z",
+            "open_issues": 328,
             "owner": "nginx-proxy",
             "repo": "nginx-proxy",
-            "stars": 19949,
+            "stars": 19964,
             "topics": [
               "docker",
               "docker-gen",
@@ -5028,11 +5253,11 @@
             "id": 41152295,
             "language": "Dockerfile",
             "license": "MIT",
-            "last_commit": "2026-11-10T08:34:17Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-24T06:59:27Z",
+            "open_issues": 11,
             "owner": "laradock",
             "repo": "laradock",
-            "stars": 12679,
+            "stars": 12668,
             "topics": [
               "docker",
               "docker-compose",
@@ -5060,35 +5285,6 @@
         },
         {
           "node_type": "item",
-          "title": "server-configs-nginx",
-          "description": "Nginx HTTP server boilerplate configs.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Nginx HTTP server boilerplate configs",
-            "homepage": null,
-            "id": 11726680,
-            "language": null,
-            "license": "MIT",
-            "last_commit": "2026-06-20T15:26:17Z",
-            "open_issues": 1,
-            "owner": "h5bp",
-            "repo": "server-configs-nginx",
-            "stars": 11565,
-            "topics": [
-              "best-practices",
-              "config",
-              "h5bp",
-              "nginx",
-              "nginx-configuration",
-              "robust",
-              "standard"
-            ]
-          },
-          "first_seen": "2026-08-28T21:22:28.977Z"
-        },
-        {
-          "node_type": "item",
           "title": "BunkerWeb",
           "description": "Open-source Web Application Firewall and reverse proxy based on NGINX.",
           "children": [],
@@ -5099,11 +5295,11 @@
             "id": 203456148,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T07:48:47Z",
-            "open_issues": 198,
+            "last_commit": "2026-12-31T13:19:29Z",
+            "open_issues": 222,
             "owner": "bunkerity",
             "repo": "bunkerweb",
-            "stars": 11345,
+            "stars": 11582,
             "topics": [
               "antibot",
               "cybersecurity",
@@ -5131,6 +5327,35 @@
         },
         {
           "node_type": "item",
+          "title": "server-configs-nginx",
+          "description": "Nginx HTTP server boilerplate configs.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Nginx HTTP server boilerplate configs",
+            "homepage": null,
+            "id": 11726680,
+            "language": null,
+            "license": "MIT",
+            "last_commit": "2026-12-14T00:43:39Z",
+            "open_issues": 2,
+            "owner": "h5bp",
+            "repo": "server-configs-nginx",
+            "stars": 11566,
+            "topics": [
+              "best-practices",
+              "config",
+              "h5bp",
+              "nginx",
+              "nginx-configuration",
+              "robust",
+              "standard"
+            ]
+          },
+          "first_seen": "2026-08-28T21:22:28.977Z"
+        },
+        {
+          "node_type": "item",
           "title": "ngxtop",
           "description": "Real-time metrics for nginx server.",
           "children": [],
@@ -5142,10 +5367,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-03-02T04:38:40Z",
-            "open_issues": 61,
+            "open_issues": 60,
             "owner": "lebinh",
             "repo": "ngxtop",
-            "stars": 6521,
+            "stars": 6519,
             "topics": [
               "cli",
               "monitoring",
@@ -5170,7 +5395,7 @@
             "open_issues": 111,
             "owner": "alexazhou",
             "repo": "VeryNginx",
-            "stars": 5968,
+            "stars": 5963,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -5187,11 +5412,11 @@
             "id": 487797390,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T06:20:07Z",
-            "open_issues": 20,
+            "last_commit": "2027-01-01T18:35:32Z",
+            "open_issues": 9,
             "owner": "ZoeyVid",
             "repo": "NPMplus",
-            "stars": 2498,
+            "stars": 2559,
             "topics": [
               "nginx",
               "nginx-php",
@@ -5219,7 +5444,7 @@
             "open_issues": 1,
             "owner": "nginx-boilerplate",
             "repo": "nginx-boilerplate",
-            "stars": 2428,
+            "stars": 2425,
             "topics": [
               "boilerplate",
               "nginx"
@@ -5243,7 +5468,7 @@
             "open_issues": 2,
             "owner": "lebinh",
             "repo": "nginx-conf",
-            "stars": 2106,
+            "stars": 2104,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -5264,7 +5489,7 @@
             "open_issues": 28,
             "owner": "openresty",
             "repo": "openresty-systemtap-toolkit",
-            "stars": 1664,
+            "stars": 1665,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -5281,11 +5506,11 @@
             "id": 198842952,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T16:32:53Z",
+            "last_commit": "2026-12-27T19:03:35Z",
             "open_issues": 0,
             "owner": "dvershinin",
             "repo": "gixy",
-            "stars": 1196,
+            "stars": 1200,
             "topics": [
               "checker",
               "configuration",
@@ -5316,7 +5541,7 @@
             "open_issues": 41,
             "owner": "angristan",
             "repo": "nginx-autoinstall",
-            "stars": 644,
+            "stars": 645,
             "topics": [
               "alpn",
               "brotli",
@@ -5337,6 +5562,48 @@
         },
         {
           "node_type": "item",
+          "title": "Corvus",
+          "description": "Self-hosted web gateway based on OpenResty: reverse proxy with an Nginx Proxy Manager-style console, Let's Encrypt, WAF rules, automatic bans, bot challenge and a waiting room, in one container.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Corvus AWPG: open-source, self-hosted reverse proxy with a built-in WAF. Free SSL, attack blocking, automatic bans, rate limits, bot challenge, live monitoring and a waiting room (access queue).",
+            "homepage": "https://corvusgateway.org/",
+            "id": 1444438859,
+            "language": "Go",
+            "license": "Apache-2.0",
+            "last_commit": "2027-01-01T03:32:57Z",
+            "open_issues": 17,
+            "owner": "corvus-gateway",
+            "repo": "corvus",
+            "stars": 584,
+            "topics": [
+              "bot-protection",
+              "ddos-protection",
+              "docker",
+              "golang",
+              "homelab",
+              "lets-encrypt",
+              "nginx",
+              "nginx-proxy-manager",
+              "nginx-proxy-manager-alternative",
+              "openresty",
+              "rate-limiting",
+              "reverse-proxy",
+              "security",
+              "self-hosted",
+              "selfhosted",
+              "ssl-certificates",
+              "waf",
+              "waiting-room",
+              "web-application-firewall",
+              "web-security"
+            ]
+          },
+          "first_seen": "2026-11-17T19:50:29.344Z"
+        },
+        {
+          "node_type": "item",
           "title": "nginx-opentracing",
           "description": "NGINX plugin for OpenTracing.",
           "children": [],
@@ -5347,8 +5614,8 @@
             "id": 106615169,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T18:14:45Z",
-            "open_issues": 39,
+            "last_commit": "2026-12-26T11:32:01Z",
+            "open_issues": 47,
             "owner": "opentracing-contrib",
             "repo": "nginx-opentracing",
             "stars": 512,
@@ -5376,11 +5643,11 @@
             "id": 1791219,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-10-19T14:24:23Z",
-            "open_issues": 85,
+            "last_commit": "2026-12-22T05:42:12Z",
+            "open_issues": 84,
             "owner": "voxpupuli",
             "repo": "puppet-nginx",
-            "stars": 465,
+            "stars": 464,
             "topics": [
               "archlinux-puppet-module",
               "bsd-puppet-module",
@@ -5415,7 +5682,7 @@
             "open_issues": 45,
             "owner": "openresty",
             "repo": "test-nginx",
-            "stars": 457,
+            "stars": 458,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -5432,11 +5699,11 @@
             "id": 20060139,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T00:21:22Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-28T07:18:37Z",
+            "open_issues": 4,
             "owner": "cubicdaiya",
             "repo": "nginx-build",
-            "stars": 430,
+            "stars": 431,
             "topics": [
               "build-tool",
               "nginx"
@@ -5457,7 +5724,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-03-09T23:43:42Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "slomkowski",
             "repo": "nginx-config-formatter",
             "stars": 421,
@@ -5525,7 +5792,7 @@
             "id": 2176697,
             "language": "Perl",
             "license": null,
-            "last_commit": "2026-12-01T11:21:45Z",
+            "last_commit": "2026-12-28T03:36:49Z",
             "open_issues": 1,
             "owner": "openresty",
             "repo": "openresty-devel-utils",
@@ -5576,7 +5843,7 @@
             "open_issues": 5,
             "owner": "perusio",
             "repo": "nginx-cache-purge",
-            "stars": 247,
+            "stars": 248,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -5593,7 +5860,7 @@
             "id": 269451950,
             "language": "Dockerfile",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T00:02:22Z",
+            "last_commit": "2026-12-31T23:24:55Z",
             "open_issues": 13,
             "owner": "fabiocicerchia",
             "repo": "nginx-lua",
@@ -5611,6 +5878,48 @@
         },
         {
           "node_type": "item",
+          "title": "GeoMetrikks",
+          "description": "Self-hosted GeoLite2 log analyzer and live map for nginx, Nginx Proxy Manager, Traefik, Caddy and Loki. Links nginx error logs to matching access log rows and manages CrowdSec bans. MIT licensed.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "GeoMetrikks is a real-time nginx/traefik/caddy/pangolin/loki access log ingestion and geo-location tracking service built with Litestar. It parses access logs, performs GeoIP lookups, and stores geo-events and access logs in PostgreSQL with TimeScaleDB/PostGIS extensions. It can also integrate with CrowdSec.",
+            "homepage": "https://geometrikks.dev",
+            "id": 1111902819,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-12-31T18:37:25Z",
+            "open_issues": 13,
+            "owner": "GilbN",
+            "repo": "geometrikks",
+            "stars": 193,
+            "topics": [
+              "agent-mode",
+              "caddy",
+              "crowdsec",
+              "geoip2",
+              "geolocation-metrics",
+              "litestar",
+              "log-metrics",
+              "loki",
+              "maplibre-gl",
+              "maxmind-geoip",
+              "multi-host",
+              "multi-source",
+              "nginx",
+              "pangolin",
+              "postgis",
+              "python",
+              "react",
+              "timescaledb",
+              "traefik",
+              "vite"
+            ]
+          },
+          "first_seen": "2027-01-01T18:53:58.825Z"
+        },
+        {
+          "node_type": "item",
           "title": "nginx-binaries",
           "description": "Nginx and njs binaries for Linux (x86_64, aarch64, ppc64le), macOS and Windows; Linux binaries are static so works on every Linux.",
           "children": [],
@@ -5625,7 +5934,7 @@
             "open_issues": 6,
             "owner": "jirutka",
             "repo": "nginx-binaries",
-            "stars": 85,
+            "stars": 86,
             "topics": [
               "binaries",
               "javascript",
@@ -5636,27 +5945,6 @@
               "njs",
               "static-binaries"
             ]
-          },
-          "first_seen": "2026-08-28T21:22:28.977Z"
-        },
-        {
-          "node_type": "item",
-          "title": "no-pool-nginx",
-          "description": "replace nginx's pool mechanism with plain malloc & free to help tools like valgrind.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "replace nginx's pool mechanism with plain malloc & free to help tools like valgrind",
-            "homepage": null,
-            "id": 750575,
-            "language": "Shell",
-            "license": null,
-            "last_commit": "2026-11-19T01:49:02Z",
-            "open_issues": 0,
-            "owner": "openresty",
-            "repo": "no-pool-nginx",
-            "stars": 76,
-            "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
         },
@@ -5676,7 +5964,7 @@
             "open_issues": 9,
             "owner": "HarshShah0203",
             "repo": "homedex",
-            "stars": 72,
+            "stars": 79,
             "topics": [
               "caddy",
               "docker",
@@ -5703,45 +5991,24 @@
         },
         {
           "node_type": "item",
-          "title": "Corvus",
-          "description": "Self-hosted web gateway based on OpenResty: reverse proxy with an Nginx Proxy Manager-style console, Let's Encrypt, WAF rules, automatic bans, bot challenge and a waiting room, in one container.",
+          "title": "no-pool-nginx",
+          "description": "replace nginx's pool mechanism with plain malloc & free to help tools like valgrind.",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Corvus AWPG: open-source, self-hosted reverse proxy with a built-in WAF. Free SSL, attack blocking, automatic bans, rate limits, bot challenge, live monitoring and a waiting room (access queue).",
-            "homepage": "https://corvusgateway.org/",
-            "id": 1444438859,
-            "language": "Go",
-            "license": "Apache-2.0",
-            "last_commit": "2026-12-02T08:11:01Z",
-            "open_issues": 18,
-            "owner": "corvus-gateway",
-            "repo": "corvus",
-            "stars": 59,
-            "topics": [
-              "bot-protection",
-              "ddos-protection",
-              "docker",
-              "golang",
-              "homelab",
-              "lets-encrypt",
-              "nginx",
-              "nginx-proxy-manager",
-              "nginx-proxy-manager-alternative",
-              "openresty",
-              "rate-limiting",
-              "reverse-proxy",
-              "security",
-              "self-hosted",
-              "selfhosted",
-              "ssl-certificates",
-              "waf",
-              "waiting-room",
-              "web-application-firewall",
-              "web-security"
-            ]
+            "description": "replace nginx's pool mechanism with plain malloc & free to help tools like valgrind",
+            "homepage": null,
+            "id": 750575,
+            "language": "Shell",
+            "license": null,
+            "last_commit": "2026-12-10T01:11:51Z",
+            "open_issues": 0,
+            "owner": "openresty",
+            "repo": "no-pool-nginx",
+            "stars": 77,
+            "topics": []
           },
-          "first_seen": "2026-11-17T19:50:29.344Z"
+          "first_seen": "2026-08-28T21:22:28.977Z"
         },
         {
           "node_type": "item",
@@ -5802,11 +6069,11 @@
             "id": 1415429112,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T05:30:05Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-22T10:45:52Z",
+            "open_issues": 8,
             "owner": "spcaeo",
             "repo": "skald",
-            "stars": 34,
+            "stars": 38,
             "topics": [
               "ai-analytics",
               "ai-crawlers",
@@ -5856,27 +6123,6 @@
               "testing",
               "typescript"
             ]
-          },
-          "first_seen": "2026-08-28T21:22:28.977Z"
-        },
-        {
-          "node_type": "item",
-          "title": "nginx-modules",
-          "description": "APT repository providing pre-built NGINX dynamic modules for Debian and Ubuntu (amd64/arm64), installable via without compiling from source.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Debian apt repository of nginx dynamic modules (brotli, zstd, geoip2, ModSecurity, headers-more, and more), built against the official nginx.org stable releases. A migration path for sury's nginx users.",
-            "homepage": "https://www.nginx-modules.com",
-            "id": 1221989097,
-            "language": "Shell",
-            "license": "BSD-2-Clause",
-            "last_commit": "2026-10-12T04:09:36Z",
-            "open_issues": 0,
-            "owner": "blendbyte",
-            "repo": "nginx-modules",
-            "stars": 27,
-            "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
         },
@@ -5934,6 +6180,27 @@
         },
         {
           "node_type": "item",
+          "title": "nginx-modules",
+          "description": "APT repository providing pre-built NGINX dynamic modules for Debian and Ubuntu (amd64/arm64), installable via without compiling from source.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Debian apt repository of nginx dynamic modules (brotli, zstd, geoip2, ModSecurity, headers-more, and more), built against the official nginx.org stable releases. A migration path for sury's nginx users.",
+            "homepage": "https://www.nginx-modules.com",
+            "id": 1221989097,
+            "language": "Shell",
+            "license": "BSD-2-Clause",
+            "last_commit": "2026-12-22T02:57:43Z",
+            "open_issues": 0,
+            "owner": "blendbyte",
+            "repo": "nginx-modules",
+            "stars": 26,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T21:22:28.977Z"
+        },
+        {
+          "node_type": "item",
           "title": "Noust",
           "description": "Deploys web apps behind nginx on your own servers: writes each site from a template, edits existing ones with a lossless config parser, tests every change with before reloading, and never rewrites a site it did not write.",
           "children": [],
@@ -5944,11 +6211,11 @@
             "id": 1117603128,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T09:56:44Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-28T09:54:21Z",
+            "open_issues": 5,
             "owner": "Perkybeet",
             "repo": "noust",
-            "stars": 10,
+            "stars": 12,
             "topics": [
               "cli",
               "control-panel",
@@ -5986,11 +6253,11 @@
             "id": 1454403514,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T03:31:19Z",
+            "last_commit": "2027-01-01T03:25:04Z",
             "open_issues": 0,
             "owner": "moonetix",
             "repo": "datacenter-ip-ranges",
-            "stars": 7,
+            "stars": 8,
             "topics": [
               "aws",
               "blocklist",
@@ -6015,6 +6282,40 @@
             ]
           },
           "first_seen": "2026-11-17T19:50:29.344Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Ingrest",
+          "description": "Self-hosted server panel for Debian and Ubuntu that serves sites from nginx with Lua modules in its own container: writes plain nginx site files and keeps hand edits to them, tests every change with before reload, issues ACME certificates, and adds a WAF, rate limits and a proof-of-work challenge.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Self-hosted server panel in one binary: sites on nginx, Docker, PostgreSQL, backups, firewall and WAF, vulnerability scans and updates for Debian and Ubuntu. REST API and MCP server.",
+            "homepage": "https://ingrest.com",
+            "id": 1476092679,
+            "language": "Go",
+            "license": "AGPL-3.0",
+            "last_commit": "2027-01-01T13:40:48Z",
+            "open_issues": 1,
+            "owner": "ingrest-dev",
+            "repo": "ingrest",
+            "stars": 6,
+            "topics": [
+              "control-panel",
+              "coolify-alternative",
+              "cpanel-alternative",
+              "docker",
+              "homelab",
+              "hosting-panel",
+              "ingrest",
+              "mcp-server",
+              "self-hosted",
+              "server-panel",
+              "vps",
+              "waf"
+            ]
+          },
+          "first_seen": "2027-01-01T18:53:58.825Z"
         },
         {
           "node_type": "item",
@@ -6049,7 +6350,7 @@
             "id": 1116279530,
             "language": "Go",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-17T11:13:00Z",
+            "last_commit": "2027-01-01T17:32:37Z",
             "open_issues": 0,
             "owner": "GeiserX",
             "repo": "nginx-mailer",
@@ -6161,7 +6462,7 @@
             "id": 1308866458,
             "language": "HTML",
             "license": "MIT",
-            "last_commit": "2026-11-08T00:10:57Z",
+            "last_commit": "2026-12-16T10:16:14Z",
             "open_issues": 0,
             "owner": "Gohar01",
             "repo": "devops-config-generator",
@@ -6181,6 +6482,39 @@
             ]
           },
           "first_seen": "2026-10-17T14:12:19.986Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ZeroLog Proxy Converter",
+          "description": "GitHub - Local-first Rust/WebAssembly tool and offline CLI that converts to and from HAProxy, Caddy, Traefik, Envoy, Apache, Kong, APISIX, F5 BIG-IP, NetScaler, and Kubernetes Ingress NGINX to Gateway API with fail-loud security-loss diagnostics and zero server uploads. Free, no signup, MIT licensed.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Local-first Rust/WebAssembly reverse proxy and ingress configuration converter (NGINX, HAProxy, Caddy, Apache, Traefik, Kubernetes Ingress to Gateway API) with security-loss detection.",
+            "homepage": "https://zerolog.ch/proxy-converter/",
+            "id": 1486925938,
+            "language": "Rust",
+            "license": "MIT",
+            "last_commit": "2026-12-09T14:06:13Z",
+            "open_issues": 0,
+            "owner": "ZerologCH",
+            "repo": "proxy-converter",
+            "stars": 1,
+            "topics": [
+              "caddy",
+              "envoy",
+              "gateway-api",
+              "haproxy",
+              "ingress",
+              "kubernetes",
+              "nginx",
+              "reverse-proxy",
+              "rust",
+              "traefik",
+              "webassembly"
+            ]
+          },
+          "first_seen": "2027-01-01T18:53:58.825Z"
         },
         {
           "node_type": "item",
@@ -6233,7 +6567,7 @@
             "id": 1413778590,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-26T06:25:24Z",
+            "last_commit": "2026-12-24T06:23:40Z",
             "open_issues": 2,
             "owner": "ipscanner",
             "repo": "ipscanner-forward-auth",
@@ -6324,7 +6658,7 @@
             "id": 1467955156,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T19:53:08Z",
+            "last_commit": "2026-12-16T16:38:41Z",
             "open_issues": 0,
             "owner": "zColdWater",
             "repo": "vibe-security-checklist",
@@ -6351,6 +6685,86 @@
             ]
           },
           "first_seen": "2026-11-28T18:56:11.739Z"
+        },
+        {
+          "node_type": "item",
+          "title": "fail2ban-bot-protection",
+          "description": "fail2ban and nginx bot-blocking setup that avoids banning real users: human-signal blocks, time-limited jails and a read-only false-positive report. Apache-2.0.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Stop bots without banning real users. fail2ban and nginx bot protection: a rule standard, a false-positive report, ready-made configs and an Agent Skill (SKILL.md) for Claude Code and other AI agents. Tested in CI.",
+            "homepage": null,
+            "id": 1497735306,
+            "language": "Shell",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-17T03:38:36Z",
+            "open_issues": 0,
+            "owner": "projectzo-official",
+            "repo": "fail2ban-bot-protection",
+            "stars": 0,
+            "topics": [
+              "agent-skills",
+              "ai-agents",
+              "anti-bot",
+              "bot-blocker",
+              "bot-detection",
+              "bot-protection",
+              "claude-code",
+              "claude-code-skill",
+              "claude-skill",
+              "claude-skills",
+              "fail2ban",
+              "false-positives",
+              "ip-ban",
+              "ip-blocking",
+              "nginx",
+              "security",
+              "server-security",
+              "skill-md",
+              "sysadmin",
+              "waf"
+            ]
+          },
+          "first_seen": "2027-01-01T18:53:58.825Z"
+        },
+        {
+          "node_type": "item",
+          "title": "GMM NGINX Config",
+          "description": "JetBrains - Open source nginx language server and linter for VS Code, Open VSX editors and JetBrains IDEs: flags directives in the wrong context, inheritance that silently drops headers, known CVEs for your nginx version, and ingress-nginx annotations, as you type. Free, MIT licensed.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "nginx language server and config linter for VS Code: ingress-nginx annotation lint and migration guidance, Kubernetes Gateway API validation, nginx-to-Caddy/Traefik conversion, TLS and security checks.",
+            "homepage": "https://gmmhub.net/products/nginx-config-vscode",
+            "id": 1481061437,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2027-01-01T17:23:18Z",
+            "open_issues": 5,
+            "owner": "JuanTorchia",
+            "repo": "gmm-nginx-vscode",
+            "stars": 0,
+            "topics": [
+              "configuration",
+              "devops",
+              "gateway-api",
+              "ingress-nginx",
+              "language-server",
+              "linter",
+              "lsp",
+              "nginx",
+              "nginx-config",
+              "open-vsx",
+              "reverse-proxy",
+              "security",
+              "sre",
+              "tls",
+              "vscode-extension",
+              "web-server"
+            ]
+          },
+          "first_seen": "2027-01-01T18:53:58.825Z"
         }
       ],
       "title": "Tools"
@@ -6374,7 +6788,7 @@
             "open_issues": 542,
             "owner": "taobao",
             "repo": "nginx-book",
-            "stars": 6956,
+            "stars": 6953,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -6395,7 +6809,7 @@
             "open_issues": 38,
             "owner": "moonbingbing",
             "repo": "openresty-best-practices",
-            "stars": 3600,
+            "stars": 3597,
             "topics": []
           },
           "first_seen": "2026-12-02T08:59:48.598Z"
@@ -6416,7 +6830,7 @@
             "open_issues": 5,
             "owner": "openresty",
             "repo": "nginx-tutorials",
-            "stars": 2862,
+            "stars": 2860,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -6462,7 +6876,7 @@
             "open_issues": 2,
             "owner": "taobao",
             "repo": "nginx-docs-cn",
-            "stars": 120,
+            "stars": 121,
             "topics": []
           },
           "first_seen": "2026-08-28T21:22:28.977Z"
@@ -6472,7 +6886,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:59:48.598Z",
+    "last_updated": "2027-01-01T18:53:58.825Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Nginx distributions, 3rd party modules, Active developers, etc. :octocat:  ",
@@ -6480,11 +6894,11 @@
       "id": 40654944,
       "language": "C",
       "license": null,
-      "last_commit": "2026-12-01T15:19:04Z",
-      "open_issues": 6,
+      "last_commit": "2027-01-01T14:06:06Z",
+      "open_issues": 7,
       "owner": "agile6v",
       "repo": "awesome-nginx",
-      "stars": 1303,
+      "stars": 1305,
       "topics": [
         "awesome",
         "awesome-list",
@@ -6496,7 +6910,7 @@
         "ngx-lua"
       ]
     },
-    "original_repository_sha": "a981ac11c306108c7425796913b7180f7148d5d5",
+    "original_repository_sha": "4c226b8f629a97e4b6d27a1a7ef8f655b1e6e6f6",
     "enhanced_repository": "enhansome/enhansome-nginx",
     "enhanced_repository_description": null,
     "title": "Awesome Nginx with stars"
